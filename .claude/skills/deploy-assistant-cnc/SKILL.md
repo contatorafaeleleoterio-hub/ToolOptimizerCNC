@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: deploy-assistant-cnc
 description: Preparar e validar deploy do app CNC em Vercel/Netlify — verificação pré-deploy, build, domínio e troubleshooting.
 ---

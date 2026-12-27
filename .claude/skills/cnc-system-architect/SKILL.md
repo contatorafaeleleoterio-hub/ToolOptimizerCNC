@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: cnc-system-architect
 description: Arquitetura e organização de código do ToolOptimizer — criar componentes, estruturar features, decidir onde cada coisa vive.
 ---

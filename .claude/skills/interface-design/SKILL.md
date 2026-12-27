@@ -1,7 +1,8 @@
 ---
+disable-model-invocation: true
 name: interface-design
 description: Design engineering for ToolOptimizer CNC. Build interfaces with craft, memory, and consistency. Maintains design decisions across sessions via .interface-design/system.md.
-user-invocable: false
+user-invocable: true
 ---
 
 # Interface Design

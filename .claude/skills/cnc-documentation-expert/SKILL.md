@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: cnc-documentation-expert
 description: Documentar fórmulas, componentes, specs técnicas e READMEs do ToolOptimizer em markdown claro e didático, sempre com fontes.
 ---

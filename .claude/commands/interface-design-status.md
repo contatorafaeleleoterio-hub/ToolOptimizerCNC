@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: interface-design-status
 description: Show current design system state including direction, tokens, and patterns.
 allowed-tools: Read, Glob

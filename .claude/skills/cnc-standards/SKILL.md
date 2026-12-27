@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: cnc-standards
 description: Padrões obrigatórios de código TypeScript do ToolOptimizer — aplicar sempre que escrever cálculos, validações ou tipos CNC.
 ---

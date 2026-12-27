@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: interface-design-extract
 description: Extract design patterns from existing code to create a system.md file.
 argument-hint: "[path]"

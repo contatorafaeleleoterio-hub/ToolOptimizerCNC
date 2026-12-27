@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: interface-design-init
 description: Build UI with craft and consistency. Applies ToolOptimizer CNC design system.
 allowed-tools: Read, Glob, Grep, Edit, Write

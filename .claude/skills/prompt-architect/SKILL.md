@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: prompt-architect
 description: Metodologia especializada em arquitetura e refinamento de prompts profissionais para agentes de IA. Ative quando o usuário solicitar "Ative o criador de prompt", "Prompt Architect", "crie um prompt para mim", "refine este prompt", ou quando precisar analisar e arquitetar tarefas de código, UX, conteúdo, produto ou arquitetura antes da execução.
 ---

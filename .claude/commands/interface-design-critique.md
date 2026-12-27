@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: interface-design-critique
 description: Critique your build for craft, then rebuild what defaulted.
 allowed-tools: Read, Glob, Grep, Edit

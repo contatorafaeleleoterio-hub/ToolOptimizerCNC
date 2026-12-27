@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: interface-design-audit
 description: Check existing code against your design system for spacing, depth, color, and pattern violations.
 argument-hint: "[path]"

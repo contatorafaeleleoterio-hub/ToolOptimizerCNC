@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: cnc-parameters-validator
 description: Validar fórmulas e parâmetros de usinagem CNC (RPM, Vc, fz, ap, ae) contra normas e catálogos, com alertas de segurança. Usar SEMPRE antes de implementar qualquer cálculo.
 ---
